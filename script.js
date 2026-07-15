@@ -7,7 +7,7 @@ const https = require('https');
 const PORT = 3000;
 const COZE_API_URL = 'https://api.coze.cn/v3/chat';
 // 默认 Token 和 Bot ID
-const ACCESS_TOKEN = process.env.COZE_ACCESS_TOKEN || 'pat_yoLB1odPd7vYSsp3uPy0ZtzAaRgLeOllSBdpHPVE49aMmfcHksWwLzHajhzUJ7et';
+const ACCESS_TOKEN = process.env.COZE_ACCESS_TOKEN || 'pat_uoxNAIlrhpMM53IhwG6ifZEL3gtEym8vYLSP4z4csIs7y6dBCKiGt0Dh0LgK1pbs';//修改之后api
 const BOT_ID = process.env.COZE_BOT_ID || '7593016536299028499';
 
 const server = http.createServer(async (req, res) => {
